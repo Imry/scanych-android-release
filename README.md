@@ -1,0 +1,1 @@
+# scanych-android-release
